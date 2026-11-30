@@ -91,3 +91,9 @@ Still to vet next sweep: cricket (@Boom_093, @MazherArshad), volleyball (@kiwi19
 - F1: @LH44Fanpage8 (Hamilton fan page, [6.7K])
 - Skipped: @ItsKingSlime (casino sponsor), @Gary161718 and @mudtrout00 (not sports accounts), @TheBlueDodger (Chelsea parody, few videos)
 
+
+## Discovered 2026-11-30 (Monday run)
+- @DreamWresling: WWE crowd and fan moments, The Rock selfie bit 29K / 1.8M
+- @Autumn_Eleven: college football stadium moments, Michigan walk-in 14K / 3M
+- @ChelseaFCW: Chelsea women's official, youth debut celebrations 1.9K
+- @HappyPunch, @NFLMemes, @SportsCenter swept daily this run: 5K-28K on top posts

@@ -93,3 +93,18 @@ Harvested from 12 niche topics (muay thai, BJJ, ninja warrior, climbing, gymnast
 - Gymnastics and skills: @awkwardgoogle and @Jeebly_Natalie posted the "hardest gymnastics move" clip ([16K-19K]); both are general viral pages, so check each post
 - Thin niches on X this week: ninja warrior, rock climbing, powerlifting, marathon. No account in those posted 1K+ like native video, so use creators' timelines and the CSV list for them.
 
+
+## Discovered 2026-11-30 (Monday run)
+- @pbretie: parkour vs normal challenge videos, 26K / 5.2M
+- @sam_gzstrength: Olympic lifting record clips, 2.1K
+- @Thora_Strong1: CrossFit training, women, 700
+- @YukiTake_life and @MarimaSipho: Hyrox race clips, 900-3.3K
+- @mindloz08: gym humor, 19K / 1.7M
+- @Ojo__Tolu: Lagos calisthenics events and dead hang challenges, 800-1K
+- @FitnessForgeHQ: bodybuilder vs fighter comparisons, 8.7K / 3.7M
+- @maku_muscle0606: daily pull-up challenge series, 3K
+- @gregogallagher, @mikepantile: own lifting clips, 300 (small but clean)
+- @YUNGJIZZY19: bodybuilding training, 1.6K
+- @TitleFightMedia: fighter training camp footage, 2.5K
+- @Grind4Gainzz: bodyweight and boxing conditioning, 2-2.4K (some posts open on street-fight footage, trim it)
+- Rejected this run: @ITeachBJJ (CGI mannequin clips), @StrongGirlsVN (AI anime), @ab_rawlifts (posing, no training), @Legacy_Arena (physique-photo overlays)

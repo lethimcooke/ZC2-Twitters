@@ -115,3 +115,17 @@ Harvested from searches for Duke Dennis, Fanum, Jynxzi, N3ON, Lacy, Agent 00, Po
 - Already on the list and confirmed this sweep: @yoxics, @scubaryan_, @Agent00update, @SlatDontMiss, @FanumUpdater, @TheClipBot, @419twizzz
 - Skipped: @validclipx (bio lists a sponsor, check before adding), @catenjoyerUS (clips of a streamer's looks, tiny)
 
+
+## Discovered 2026-11-30 (Monday run)
+- @xqcburgerflip: xQc stream clips, 34K / 819K
+- @grxunt: streamer drama clips (Valkyrae), 5.6K / 7.7M
+- @dokiclips: GTA 6 streamer moments, 4.3K
+- @caseohOOC: CaseOh stream clips, 10-21K
+- @alogmissile: Clavicular and Myron Gaines stream clips, 15.8K / 2.5M
+- @ishowmoviesss: Clavicular IRL clips, 4.5K (captions add unverified claims, check each)
+- @LouDremont: OF-model and streamer collab clips (Sophie Rain), 2.3K / 1.8M
+- @bloomjpg: streamer drama and podcast clips, 5-29K
+- @ricchsyco: Piper Rockelle stream and podcast clips, 4.9K
+- @AleksLeVO: streamer, own GTA 6 clips, 11K
+- @thecorruptmp4: Stable Ronaldo IRL clips, 14.5K
+- Rejected this run: @vxdeo and @FightluckBet (casino and betting sponsors)
