@@ -129,3 +129,11 @@ Harvested from searches for Duke Dennis, Fanum, Jynxzi, N3ON, Lacy, Agent 00, Po
 - @AleksLeVO: streamer, own GTA 6 clips, 11K
 - @thecorruptmp4: Stable Ronaldo IRL clips, 14.5K
 - Rejected this run: @vxdeo and @FightluckBet (casino and betting sponsors)
+
+## Discovered 2026-12-03 (Thursday run)
+- @0xStelo: Clavicular and streamer clips, 6.1K
+- @Ostacruizer: streamer clips, Clavicular boat clip 3.9K
+- @Awk20000: streamer news clips (Emiru), 2-3K
+- @toutourienn: streamer clips, Kanel Joseph and Alice Rosenblum 4.3K
+- @Jay_Clippo: streamer drama clips (Reggie), 7K
+- Rejected this run: @korzawyd and @FeratiClips (Roobet-sponsored); clips with Cash Nasty's social-handle strip (TikTok, Snapchat, Instagram) and Julia Filippo's own YouTube/Instagram stamp

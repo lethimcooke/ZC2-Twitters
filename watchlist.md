@@ -97,3 +97,10 @@ Still to vet next sweep: cricket (@Boom_093, @MazherArshad), volleyball (@kiwi19
 - @Autumn_Eleven: college football stadium moments, Michigan walk-in 14K / 3M
 - @ChelseaFCW: Chelsea women's official, youth debut celebrations 1.9K
 - @HappyPunch, @NFLMemes, @SportsCenter swept daily this run: 5K-28K on top posts
+
+## Discovered 2026-12-03 (Thursday run)
+- @BR_OpenIce: NHL highlight clips from broadcasts, Jack Hughes goal 2.3K / 186K (a play we already ran)
+- @TheRugbyIssue: rugby highlights, France try 8.7K / 845K
+- @BarclayCard18: tennis throwbacks, Murray lob 1.9K (end card, trim it)
+- @thealexiskraft: NFL fan moments, own posts, 8.7K / 194K
+- @VerdeLonghorn: college mascot moments, 3.1K

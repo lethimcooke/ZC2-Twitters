@@ -80,7 +80,7 @@ TikTok and Instagram outliers for: gym, deadlift, calisthenics, strongman, gym f
 
 ## Account discovery sweep, 2026-11-25
 Search for fitness topics on X returns mostly news and memes, so only a few creators passed the check (native video, recent, 1K+ likes on a top post).
-- @ScreenTimeUK (94K, gym moments and day-in-the-life, [25K]), @ThorBjornsson_ (145K, strongman skits and records), @TheFigen_ (2.7M, humor and gym moments, [2.4K median]), @contentmachinee (personal trainer skits, [3K]), @FitHubHQ_ (kettlebell and strength challenges, [3.8K]), @DailyFitHQ (routines, [2.4K]), @Physique_HQ and @PhyFormula (small, physique craft), @the17thman (older lifter, [3K]), @labsandlifts (sandbags and lifting), @zaneyfitness and @zane_weitenberg (abs and plank challenges), @maru_pullup (calisthenics progress), @thatdudereed_ (transformation, [8K]), @Fitmodeldaily (training moments), @FitSculptor, @sculptherbody (routines, [3K-19K]), @MUSCLESURGE (Arnold training clips), @Schwarzenegger (training and fitness posts).
+- @ScreenTimeUK (94K, gym moments and day-in-the-life, [25K]), @ThorBjornsson_ (145K, strongman skits and records), @TheFigen_ (2.7M, humor and gym moments, [2.4K median]), @contentmachinee (personal trainer skits, [3K]), @FitHubHQ_ (kettlebell and strength challenges, [3.8K]), @DailyFitHQ (routines, [2.4K]), @Physique_HQ and @PhyFormula (small, physique craft), @the17thman (older lifter, [3K]), @zaneyfitness and @zane_weitenberg (abs and plank challenges), @maru_pullup (calisthenics progress), @thatdudereed_ (transformation, [8K]), @Fitmodeldaily (training moments), @FitSculptor, @sculptherbody (routines, [3K-19K]), @MUSCLESURGE (Arnold training clips), @Schwarzenegger (training and fitness posts).
 - Not added: accounts whose clips were CGI mannequins or AI video (@GWANJEZ, @DailyFitHQ's mannequin posts), thirst-framed physique pages, and casino-sponsored pages.
 Most CSV fitness handles (@Fitnesswork_out, @fitnesshookedd, @ClenchFitness, @_MusclesBuilder, brand accounts) had no video above 250 likes in the last two weeks.
 
@@ -108,3 +108,12 @@ Harvested from 12 niche topics (muay thai, BJJ, ninja warrior, climbing, gymnast
 - @TitleFightMedia: fighter training camp footage, 2.5K
 - @Grind4Gainzz: bodyweight and boxing conditioning, 2-2.4K (some posts open on street-fight footage, trim it)
 - Rejected this run: @ITeachBJJ (CGI mannequin clips), @StrongGirlsVN (AI anime), @ab_rawlifts (posing, no training), @Legacy_Arena (physique-photo overlays)
+
+## Discovered 2026-12-03 (Thursday run)
+- @Dgamez889: Hyrox race moments, 2.4K / 3.9M
+- @SusieM414141: homemade obstacle training clips, 500 / 360K
+- @Holavix47935: handstand and mobility clips, 600-3.4K (re-check bio before each use)
+
+## Never use (adult-page or casino bios, checked 2026-12-03)
+- @labsandlifts and @noskilljuscake: OnlyFans link in bio. @labsandlifts was on the list and ran once on 11-30.
+- @cryptopizzagirl: crypto casino partner
